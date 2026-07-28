@@ -1,0 +1,296 @@
+/* -------------------- BODY -------------------- */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-image:url("bg img.jpeg"); /* Change your image path */
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* -------------------- SECTION -------------------- */
+
+#Registration{
+    padding:40px 0;
+}
+header{
+    color: black;
+    text-align:center;
+    font-size: 50px;
+    font-weight: bold;
+}
+article{
+    color: black;
+    text-align:center;
+}
+nav{
+    text-align:right;
+    padding:auto;
+}
+nav a{
+    display:inline-block;
+    text-decoration:none;
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+    margin:5px;
+    padding:5px;
+    border:2px solid black;
+    border-radius:15px;
+}
+nav a:hover{
+    color:blue;
+    background-color:white;
+}
+/* -------------------- FORM -------------------- */
+
+form{
+    width:600px;
+    margin:auto;
+    padding:30px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border:2px solid black;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+form h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+/* -------------------- LABEL + INPUT ALIGNMENT -------------------- */
+
+.group{
+    display:flex;
+    align-items:flex-start;
+    margin-bottom:20px;
+}
+
+.group>label{
+    width:180px;
+    font-size:18px;
+    font-weight:bold;
+    padding-top:10px;
+}
+
+.field-wrapper{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* -------------------- INPUTS -------------------- */
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    font-size:16px;
+    border:2px solid #999;
+    border-radius:8px;
+    outline:none;
+    box-sizing:border-box;
+    transition:0.3s;
+    background:white;
+}
+
+textarea{
+    resize:vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#0066ff;
+    box-shadow:0 0 8px rgba(0,102,255,.3);
+}
+
+/* -------------------- RADIO BUTTON -------------------- */
+
+.radio-group{
+    display:flex;
+    gap:25px;
+    padding-top:8px;
+}
+
+.radio-group label{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    font-size:17px;
+}
+
+.radio-group input{
+    width:auto;
+}
+
+/* -------------------- CHECKBOX -------------------- */
+
+.checkbox-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    padding-top:8px;
+}
+
+.checkbox-group label{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    font-size:17px;
+}
+
+.checkbox-group input{
+    width:auto;
+}
+
+/* -------------------- FILE INPUT -------------------- */
+
+input[type=file]{
+    padding:6px;
+}
+
+/* -------------------- ERROR MESSAGE -------------------- */
+
+.error{
+    display:none;
+    color:red;
+    font-size:13px;
+    margin-top:5px;
+    font-weight:bold;
+}
+
+/* -------------------- VALIDATION -------------------- */
+
+/* Invalid */
+
+input:not([type="radio"]):not([type="checkbox"]):not(:placeholder-shown):invalid,
+select:invalid,
+textarea:not(:placeholder-shown):invalid{
+    border:2px solid red;
+}
+
+/* Show Error */
+
+input:not([type="radio"]):not([type="checkbox"]):not(:placeholder-shown):invalid + .error,
+select:invalid + .error,
+textarea:not(:placeholder-shown):invalid + .error{
+    display:block;
+}
+
+/* Valid */
+
+input:not([type="radio"]):not([type="checkbox"]):not(:placeholder-shown):valid,
+select:valid,
+textarea:not(:placeholder-shown):valid{
+    border:2px solid green;
+}
+
+/* -------------------- BUTTONS -------------------- */
+
+.button-container{
+    text-align:center;
+    margin-top:25px;
+}
+
+button{
+    width:150px;
+    padding:12px;
+    margin:10px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+    color:white;
+}
+
+#b1{
+    background:#198754;
+}
+
+#b1:hover{
+    background:#146c43;
+}
+
+#b2{
+    background:#dc3545;
+}
+
+#b2:hover{
+    background:#bb2d3b;
+}
+h1{
+    color: black;
+    text-align:center;
+    font-size: 50px;
+    font-weight: bold;
+}
+table{
+    width:85%;
+    margin:40px auto;
+}
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    margin:auto;
+    box-shadow: inset 0px 0px 10px 5px rgba(0,0,0,0.25);
+}
+th{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: steelblue;
+}
+td{
+    text-align:center;
+    font-size: 20px;
+}
+tr:nth-child(even){
+    background-color: wheat;
+}
+tr:nth-child(odd){
+    background-color:mintcream;
+}
+tr:hover{
+    background-color: skyblue;
+}
+#footer{
+    text-align:center;
+    font-size: 15px;
+    color: black;
+    margin-top: 20px;
+}
+@media screen and (max-width:320px){
+    header h1{
+        font-size: 50px;
+        color:black;
+        text-align: center;
+        justify-content: center;
+        width:auto;
+        display: inline-block;
+    }
+    nav{
+        background-color: black;
+        color: beige;
+        padding:10px;
+        margin:8px;
+        width:auto;
+    }
+    nav a{
+        color:white;
+        border:2px solid gray;
+        border-radius: 5px;
+        align-items: end;
+    }
+
+    
+}

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Registration Form</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <h1 id="Home">Student Registration Form</h1>
+    </header> 
+   <nav>
+        <a href="#Home">Home</a>
+        <a href="#Registration">Registration Form</a>
+        <a href="#Students">Students</a>
+    </nav>
+     <article>
+        <h2>Welcome to Student Registration Portal</h2>
+        <p>Fill the form to register student details.</p>
+    </article>
+<section id="Registration">
+
+    <form action="#">
+
+        <h2>Student Registration Form</h2>
+
+        <!-- Name -->
+        <div class="group">
+            <label for="name">Name:</label>
+
+            <div class="field-wrapper">
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder=" "
+                    required
+                    pattern="[A-Za-z ]{3,30}">
+
+                <span class="error">
+                    Name must contain only letters (3-30 characters).
+                </span>
+            </div>
+        </div>
+
+        <!-- Email -->
+        <div class="group">
+            <label for="email">Email:</label>
+
+            <div class="field-wrapper">
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder=" "
+                    required>
+
+                <span class="error">
+                    Enter a valid email address.
+                </span>
+            </div>
+        </div>
+
+        <!-- Password -->
+        <div class="group">
+            <label for="password">Password:</label>
+
+            <div class="field-wrapper">
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder=" "
+                    required
+                    pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$">
+
+                <span class="error">
+                    Password must contain at least 6 characters, one uppercase, one lowercase, one number and one special character.
+                </span>
+            </div>
+        </div>
+
+        <!-- Mobile -->
+        <div class="group">
+            <label for="mobile">Mobile:</label>
+
+            <div class="field-wrapper">
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder=" "
+                    pattern="[6-9][0-9]{9}"
+                    required>
+
+                <span class="error">
+                    Enter a valid 10-digit mobile number.
+                </span>
+            </div>
+        </div>
+
+        <!-- Date of Birth -->
+        <div class="group">
+            <label for="dob">Date of Birth:</label>
+
+            <div class="field-wrapper">
+                <input
+                    type="date"
+                    id="dob"
+                    name="dob"
+                    required>
+
+                <span class="error">
+                    Please select your date of birth.
+                </span>
+            </div>
+        </div>
+
+        <!-- Gender -->
+        <div class="group">
+
+            <label>Gender:</label>
+
+            <div class="field-wrapper radio-group">
+
+                <label>
+                    <input
+                        type="radio"
+                        name="gender"
+                        value="Male"
+                        required>
+                    Male
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="gender"
+                        value="Female">
+                    Female
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Skills -->
+        <div class="group">
+
+            <label>Skills:</label>
+
+            <div class="checkbox-group">
+
+                <label>
+                    <input type="checkbox" name="skills" value="HTML">
+                    HTML
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="CSS">
+                    CSS
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="JavaScript">
+                    JavaScript
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="Bootstrap">
+                    Bootstrap
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="React">
+                    React
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Department -->
+        <div class="group">
+
+            <label for="department">Department:</label>
+
+            <div class="field-wrapper">
+
+                <select
+                    id="department"
+                    name="department"
+                    required>
+
+                    <option value="">
+                        Select Department
+                    </option>
+
+                    <option value="Computer Applications">
+                        Computer Applications
+                    </option>
+
+                    <option value="Computer Science">
+                        Computer Science
+                    </option>
+
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+
+                    <option value="Electrical Engineering">
+                        Electrical Engineering
+                    </option>
+
+                    <option value="Data Science">
+                        Data Science
+                    </option>
+
+                </select>
+
+                <span class="error">
+                    Please select a department.
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="group">
+
+            <label for="photo">
+                Profile Photo:
+            </label>
+
+            <div class="field-wrapper">
+
+                <input
+                    type="file"
+                    id="photo"
+                    name="photo"
+                    accept="image/*"
+                    required>
+
+                <span class="error">
+                    Please upload your profile photo.
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Address -->
+        <div class="group">
+
+            <label for="address">
+                Address:
+            </label>
+
+            <div class="field-wrapper">
+
+                <textarea
+                    id="address"
+                    name="address"
+                    rows="4"
+                    placeholder=" "
+                    required></textarea>
+
+                <span class="error">
+                    Address cannot be empty.
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-container">
+
+            <button
+                type="submit"
+                id="b1">
+                Submit
+            </button>
+
+            <button
+                type="reset"
+                id="b2">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+<section id="Students">
+        <h1>Student Details</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Mobile</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Raja</td>
+                    <td>raja101@gmail.com</td>
+                    <td rowspan="2">Computer Applications</td>
+                    <td>9867094595</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Sandy</td>
+                    <td>sandy102@gmail.com</td>
+                    <td>9867094596</td>
+                </tr>
+                <tr>
+                    <td>103</td>
+                    <td>Ravi</td>
+                    <td>ravi103@gmail.com</td>
+                    <td>Information Technology</td>
+                    <td>9867094597</td>
+                </tr>
+                <tr>
+                    <td>104</td>
+                    <td>Santhosh</td>
+                    <td>santhosh104@gmail.com</td>
+                    <td>Electrical Engineering</td>
+                    <td>8753490445</td>
+                </tr>
+                <tr>
+                    <td>105</td>
+                    <td>Divya</td>
+                    <td>divya105@gmail.com</td>
+                    <td>Data Science</td>
+                    <td>6785349018</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </section>
+    <footer id="footer">
+        <p>&copy; 2026 Student Registration. All rights reserved.</p>
+    </footer>
+</body>
+</html>
